@@ -1,9 +1,14 @@
 # Girisham Tech Innnovations
 
-- Rebranding ID: 681617b5b61e49fca4745f05
-- User ID: 677e2625b50f673c1ac671bd
-- App name: Girisham Tech Innnovations
-- Product name: Button Sender
+Girisham Tech Innnovations by Girisham Tech Innnovations.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/girisham-tech-innnovations/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/girisham-tech-innnovations/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/girisham-tech-innnovations/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Girisham Tech Innnovations** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/girisham-tech-innnovations/releases/latest) and reinstall.
